@@ -49,17 +49,24 @@ for name, e in cases:
 
 # Proposition check: the intensity-scaled tax path keeps q non-decreasing
 Lbar = M.Lbar_bound(p, x0[2])
-ts0 = M.tau_safe(p, x0[3], Lbar)
+core_safe_tax = M.tau_safe(p, x0[3], Lbar)
+core_intensity = p.rhoM
 checks = []
 for name, e in cases[1:]:
-    df0 = simulate_ext(p, e, x0, TT, lambda t: ts0)        # intensity path is policy-invariant
-    kap = df0.kappa_int.values
-    path = lambda t, kap=kap: tau_safe_intensity(ts0, kap[min(t, len(kap) - 1)], kap[0])
+    df0 = simulate_ext(p, e, x0, TT, lambda t: core_safe_tax)
+    # The intensity path is policy-invariant. Use the core tax and intensity
+    # as a common reference, then evaluate the safe tax at each date's intensity.
+    intensity = df0.kappa_int.values
+
+    def path(t):
+        return tau_safe_intensity(core_safe_tax, intensity[t], core_intensity)
+
     df = simulate_ext(p, e, x0, TT, path)
     mono = bool((df.q.diff().fillna(0) >= -1e-12).all())
-    checks.append(dict(name=name, monotone=mono, tau_end=float(path(TT - 1))))
+    checks.append(dict(name=name, monotone=mono, tau_initial=float(path(0)),
+                       tau_end=float(path(TT - 1))))
 
-R = dict(cases=rows, tau_s0=ts0, checks=checks)
+R = dict(cases=rows, tau_s0=core_safe_tax, checks=checks)
 json.dump(R, open("results_ext.json", "w"), indent=1, default=float)
 
 s = "\\setlength{\\tabcolsep}{4pt}\n\\begin{tabular}{lcccccccc}\n\\toprule\n"

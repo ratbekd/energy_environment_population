@@ -104,32 +104,38 @@
   {
    "name": "Scarcity: backstop $t=20$",
    "monotone": true,
-   "tau_end": 0.009945594511377625
+   "tau_initial": 0.030432668808360624,
+   "tau_end": 0.009945455556737823
   },
   {
    "name": "Scarcity: backstop $t=15$",
    "monotone": true,
-   "tau_end": 0.009948165123881957
+   "tau_initial": 0.03042480498643921,
+   "tau_end": 0.009945455556737823
   },
   {
    "name": "Scarcity: backstop $t=12$",
    "monotone": true,
-   "tau_end": 0.009961559087582518
+   "tau_initial": 0.0303838968585044,
+   "tau_end": 0.009945455556737823
   },
   {
    "name": "Clean research: $\\xi=2$",
    "monotone": true,
+   "tau_initial": 0.03043309400361773,
    "tau_end": 0.009460976713100231
   },
   {
    "name": "Clean research: $\\xi=5$",
    "monotone": true,
+   "tau_initial": 0.03043309400361773,
    "tau_end": 0.001710714208045464
   },
   {
    "name": "Both: backstop $t=20$, $\\xi=2$",
    "monotone": true,
-   "tau_end": 0.0006574345744375786
+   "tau_initial": 0.030432668808360624,
+   "tau_end": 0.0006574253891058842
   }
  ]
 }
