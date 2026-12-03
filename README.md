@@ -60,3 +60,4 @@ Data:
   2026-12-03), based on the Energy Institute Statistical Review of World Energy and Ember.
   fossil_share_energy = 98.9 in 2024 sets thF0 = 0.99 in model.py (Section 6.4). Shares are in
   per cent of primary energy (or of electricity for *_elec). The model itself reads no data file.
+- data/regional_sources.md: source notes for the Bangladesh anchor (energy, air pollution, hilsa fishery) used in Section 6.4.
