@@ -1,0 +1,410 @@
+{
+  "horizon": 150,
+  "pristine_stationary_stock": 2.00025,
+  "floor_stationary_stock": 0.1000125,
+  "benchmark": {
+    "q_first_fall": 8,
+    "output_first_fall_after_q": 15,
+    "no_return": 15
+  },
+  "continuous_harvest": {
+    "weight": 0.16529888822158656,
+    "cases": [
+      {
+        "cutoff_fraction": 0.0,
+        "cutoff_stock": 0.0,
+        "q_first_fall": 8,
+        "output_first_fall_after_q": 15,
+        "no_return": null,
+        "extinction_date": null,
+        "last_rescue": null,
+        "min_stock": 0.1000125,
+        "min_population": 0.08568830652712542,
+        "population_at_end": 9.955724548302248,
+        "cutoff_at_warning_boundary": 0.06878475831450288
+      },
+      {
+        "cutoff_fraction": 0.05,
+        "cutoff_stock": 0.1000125,
+        "q_first_fall": 8,
+        "output_first_fall_after_q": 15,
+        "no_return": null,
+        "extinction_date": null,
+        "last_rescue": null,
+        "min_stock": 0.1000125,
+        "min_population": 0.08568830652712542,
+        "population_at_end": 9.955724548302248
+      },
+      {
+        "cutoff_fraction": 0.055,
+        "cutoff_stock": 0.11001375,
+        "q_first_fall": 8,
+        "output_first_fall_after_q": 15,
+        "no_return": 16,
+        "extinction_date": 17,
+        "last_rescue": {
+          "adoption": 15,
+          "tax": 0.075,
+          "quality_after_adoption": 0.5030164755367758,
+          "safe_tax_after_adoption": 0.04387911935145665
+        },
+        "min_stock": 0.0,
+        "min_population": 1.7871293335178575e-23,
+        "population_at_end": 1.7871293335178575e-23
+      },
+      {
+        "cutoff_fraction": 0.06,
+        "cutoff_stock": 0.12001499999999998,
+        "q_first_fall": 8,
+        "output_first_fall_after_q": 15,
+        "no_return": 16,
+        "extinction_date": 17,
+        "last_rescue": {
+          "adoption": 15,
+          "tax": 0.075,
+          "quality_after_adoption": 0.5030164755367758,
+          "safe_tax_after_adoption": 0.04387911935145665
+        },
+        "min_stock": 0.0,
+        "min_population": 1.7871293335178575e-23,
+        "population_at_end": 1.7871293335178575e-23
+      },
+      {
+        "cutoff_fraction": 0.065,
+        "cutoff_stock": 0.13001625,
+        "q_first_fall": 8,
+        "output_first_fall_after_q": 15,
+        "no_return": 16,
+        "extinction_date": 17,
+        "last_rescue": {
+          "adoption": 15,
+          "tax": 0.075,
+          "quality_after_adoption": 0.5030164755367758,
+          "safe_tax_after_adoption": 0.04387911935145665
+        },
+        "min_stock": 0.0,
+        "min_population": 1.7871293335178575e-23,
+        "population_at_end": 1.7871293335178575e-23
+      },
+      {
+        "cutoff_fraction": 0.07,
+        "cutoff_stock": 0.14001750000000002,
+        "q_first_fall": 8,
+        "output_first_fall_after_q": 15,
+        "no_return": 15,
+        "extinction_date": 16,
+        "last_rescue": {
+          "adoption": 14,
+          "tax": 0.05,
+          "quality_after_adoption": 0.4934434393449079,
+          "safe_tax_after_adoption": 0.04436617936898543
+        },
+        "min_stock": 0.0,
+        "min_population": 1.7474580940656735e-23,
+        "population_at_end": 1.7474580940656735e-23
+      },
+      {
+        "cutoff_fraction": 0.075,
+        "cutoff_stock": 0.15001874999999998,
+        "q_first_fall": 8,
+        "output_first_fall_after_q": 15,
+        "no_return": 15,
+        "extinction_date": 16,
+        "last_rescue": {
+          "adoption": 14,
+          "tax": 0.05,
+          "quality_after_adoption": 0.4934434393449079,
+          "safe_tax_after_adoption": 0.04436617936898543
+        },
+        "min_stock": 0.0,
+        "min_population": 1.7474580940656735e-23,
+        "population_at_end": 1.7474580940656735e-23
+      },
+      {
+        "cutoff_fraction": 0.1,
+        "cutoff_stock": 0.200025,
+        "q_first_fall": 8,
+        "output_first_fall_after_q": 15,
+        "no_return": 15,
+        "extinction_date": 16,
+        "last_rescue": {
+          "adoption": 14,
+          "tax": 0.05,
+          "quality_after_adoption": 0.4934434393449079,
+          "safe_tax_after_adoption": 0.04436617936898543
+        },
+        "min_stock": 0.0,
+        "min_population": 1.7474580940656735e-23,
+        "population_at_end": 1.7474580940656735e-23
+      },
+      {
+        "cutoff_fraction": 0.15,
+        "cutoff_stock": 0.30003749999999996,
+        "q_first_fall": 8,
+        "output_first_fall_after_q": 15,
+        "no_return": 15,
+        "extinction_date": 16,
+        "last_rescue": {
+          "adoption": 14,
+          "tax": 0.05,
+          "quality_after_adoption": 0.4934434393449079,
+          "safe_tax_after_adoption": 0.04436617936898543
+        },
+        "min_stock": 0.0,
+        "min_population": 1.7474580940656735e-23,
+        "population_at_end": 1.7474580940656735e-23
+      },
+      {
+        "cutoff_fraction": 0.2,
+        "cutoff_stock": 0.40005,
+        "q_first_fall": 8,
+        "output_first_fall_after_q": 15,
+        "no_return": 15,
+        "extinction_date": 16,
+        "last_rescue": {
+          "adoption": 14,
+          "tax": 0.05,
+          "quality_after_adoption": 0.4934434393449079,
+          "safe_tax_after_adoption": 0.04436617936898543
+        },
+        "min_stock": 0.0,
+        "min_population": 1.7474580940656735e-23,
+        "population_at_end": 1.7474580940656735e-23
+      },
+      {
+        "cutoff_fraction": 0.3,
+        "cutoff_stock": 0.6000749999999999,
+        "q_first_fall": 8,
+        "output_first_fall_after_q": 15,
+        "no_return": 15,
+        "extinction_date": 16,
+        "last_rescue": {
+          "adoption": 14,
+          "tax": 0.05,
+          "quality_after_adoption": 0.4934434393449079,
+          "safe_tax_after_adoption": 0.04436617936898543
+        },
+        "min_stock": 0.0,
+        "min_population": 1.7474580940656735e-23,
+        "population_at_end": 1.7474580940656735e-23
+      },
+      {
+        "cutoff_fraction": 0.4,
+        "cutoff_stock": 0.8001,
+        "q_first_fall": 8,
+        "output_first_fall_after_q": 15,
+        "no_return": 14,
+        "extinction_date": 15,
+        "last_rescue": {
+          "adoption": 13,
+          "tax": 0.05,
+          "quality_after_adoption": 0.674900612749927,
+          "safe_tax_after_adoption": 0.0372095497191769
+        },
+        "min_stock": 0.0,
+        "min_population": 1.6227875496719058e-23,
+        "population_at_end": 1.6227875496719058e-23
+      }
+    ]
+  },
+  "pulse_harvest": {
+    "weight": 0.35714285714285715,
+    "cases": [
+      {
+        "cutoff_fraction": 0.0,
+        "cutoff_stock": 0.0,
+        "q_first_fall": 8,
+        "output_first_fall_after_q": 15,
+        "no_return": null,
+        "extinction_date": null,
+        "last_rescue": null,
+        "min_stock": 0.10001250000000003,
+        "min_population": 0.08568837199295733,
+        "population_at_end": 9.954969931022259,
+        "cutoff_at_warning_boundary": 0.08406301338234733
+      },
+      {
+        "cutoff_fraction": 0.05,
+        "cutoff_stock": 0.1000125,
+        "q_first_fall": 8,
+        "output_first_fall_after_q": 15,
+        "no_return": null,
+        "extinction_date": null,
+        "last_rescue": null,
+        "min_stock": 0.10001250000000003,
+        "min_population": 0.08568837199295733,
+        "population_at_end": 9.954969931022259
+      },
+      {
+        "cutoff_fraction": 0.055,
+        "cutoff_stock": 0.11001375,
+        "q_first_fall": 8,
+        "output_first_fall_after_q": 15,
+        "no_return": 17,
+        "extinction_date": 18,
+        "last_rescue": {
+          "adoption": 16,
+          "tax": 0.075,
+          "quality_after_adoption": 0.49149137267366644,
+          "safe_tax_after_adoption": 0.04446753023430336
+        },
+        "min_stock": 0.0,
+        "min_population": 1.8819084009291365e-23,
+        "population_at_end": 1.8819084009291365e-23
+      },
+      {
+        "cutoff_fraction": 0.06,
+        "cutoff_stock": 0.12001499999999998,
+        "q_first_fall": 8,
+        "output_first_fall_after_q": 15,
+        "no_return": 16,
+        "extinction_date": 17,
+        "last_rescue": {
+          "adoption": 15,
+          "tax": 0.075,
+          "quality_after_adoption": 0.5042879645339438,
+          "safe_tax_after_adoption": 0.04381564335549549
+        },
+        "min_stock": 0.0,
+        "min_population": 1.8314935930696867e-23,
+        "population_at_end": 1.8314935930696867e-23
+      },
+      {
+        "cutoff_fraction": 0.065,
+        "cutoff_stock": 0.13001625,
+        "q_first_fall": 8,
+        "output_first_fall_after_q": 15,
+        "no_return": 16,
+        "extinction_date": 17,
+        "last_rescue": {
+          "adoption": 15,
+          "tax": 0.075,
+          "quality_after_adoption": 0.5042879645339438,
+          "safe_tax_after_adoption": 0.04381564335549549
+        },
+        "min_stock": 0.0,
+        "min_population": 1.8314935930696867e-23,
+        "population_at_end": 1.8314935930696867e-23
+      },
+      {
+        "cutoff_fraction": 0.07,
+        "cutoff_stock": 0.14001750000000002,
+        "q_first_fall": 8,
+        "output_first_fall_after_q": 15,
+        "no_return": 16,
+        "extinction_date": 17,
+        "last_rescue": {
+          "adoption": 15,
+          "tax": 0.075,
+          "quality_after_adoption": 0.5042879645339438,
+          "safe_tax_after_adoption": 0.04381564335549549
+        },
+        "min_stock": 0.0,
+        "min_population": 1.8314935930696867e-23,
+        "population_at_end": 1.8314935930696867e-23
+      },
+      {
+        "cutoff_fraction": 0.075,
+        "cutoff_stock": 0.15001874999999998,
+        "q_first_fall": 8,
+        "output_first_fall_after_q": 15,
+        "no_return": 16,
+        "extinction_date": 17,
+        "last_rescue": {
+          "adoption": 15,
+          "tax": 0.075,
+          "quality_after_adoption": 0.5042879645339438,
+          "safe_tax_after_adoption": 0.04381564335549549
+        },
+        "min_stock": 0.0,
+        "min_population": 1.8314935930696867e-23,
+        "population_at_end": 1.8314935930696867e-23
+      },
+      {
+        "cutoff_fraction": 0.1,
+        "cutoff_stock": 0.200025,
+        "q_first_fall": 8,
+        "output_first_fall_after_q": 15,
+        "no_return": 15,
+        "extinction_date": 16,
+        "last_rescue": {
+          "adoption": 14,
+          "tax": 0.05,
+          "quality_after_adoption": 0.4939564648580577,
+          "safe_tax_after_adoption": 0.044339659519219414
+        },
+        "min_stock": 0.0,
+        "min_population": 1.7830138496891545e-23,
+        "population_at_end": 1.7830138496891545e-23
+      },
+      {
+        "cutoff_fraction": 0.15,
+        "cutoff_stock": 0.30003749999999996,
+        "q_first_fall": 8,
+        "output_first_fall_after_q": 15,
+        "no_return": 15,
+        "extinction_date": 16,
+        "last_rescue": {
+          "adoption": 14,
+          "tax": 0.05,
+          "quality_after_adoption": 0.4939564648580577,
+          "safe_tax_after_adoption": 0.044339659519219414
+        },
+        "min_stock": 0.0,
+        "min_population": 1.7830138496891545e-23,
+        "population_at_end": 1.7830138496891545e-23
+      },
+      {
+        "cutoff_fraction": 0.2,
+        "cutoff_stock": 0.40005,
+        "q_first_fall": 8,
+        "output_first_fall_after_q": 15,
+        "no_return": 15,
+        "extinction_date": 16,
+        "last_rescue": {
+          "adoption": 14,
+          "tax": 0.05,
+          "quality_after_adoption": 0.4939564648580577,
+          "safe_tax_after_adoption": 0.044339659519219414
+        },
+        "min_stock": 0.0,
+        "min_population": 1.7830138496891545e-23,
+        "population_at_end": 1.7830138496891545e-23
+      },
+      {
+        "cutoff_fraction": 0.3,
+        "cutoff_stock": 0.6000749999999999,
+        "q_first_fall": 8,
+        "output_first_fall_after_q": 15,
+        "no_return": 15,
+        "extinction_date": 16,
+        "last_rescue": {
+          "adoption": 14,
+          "tax": 0.05,
+          "quality_after_adoption": 0.4939564648580577,
+          "safe_tax_after_adoption": 0.044339659519219414
+        },
+        "min_stock": 0.0,
+        "min_population": 1.7830138496891545e-23,
+        "population_at_end": 1.7830138496891545e-23
+      },
+      {
+        "cutoff_fraction": 0.4,
+        "cutoff_stock": 0.8001,
+        "q_first_fall": 8,
+        "output_first_fall_after_q": 15,
+        "no_return": 14,
+        "extinction_date": 15,
+        "last_rescue": {
+          "adoption": 13,
+          "tax": 0.05,
+          "quality_after_adoption": 0.6752047753908614,
+          "safe_tax_after_adoption": 0.03720033418683134
+        },
+        "min_stock": 0.0,
+        "min_population": 1.644077074117597e-23,
+        "population_at_end": 1.644077074117597e-23
+      }
+    ]
+  }
+}

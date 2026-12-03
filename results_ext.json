@@ -1,0 +1,135 @@
+{
+ "cases": [
+  {
+   "name": "Core model",
+   "collapse": true,
+   "q_fall": 8,
+   "no_return": 15,
+   "Ypeak": 14,
+   "qmin": 0.05,
+   "Lmin": 0.00023192606786183367,
+   "p15": 0.023404255319148935,
+   "eps15": 1.0,
+   "kappa15": 1.0,
+   "y40_base_rel": 1.0,
+   "g_long": 1.3476210367424926
+  },
+  {
+   "name": "Scarcity: backstop $t=20$",
+   "collapse": true,
+   "q_fall": 8,
+   "no_return": 15,
+   "Ypeak": 15,
+   "qmin": 0.05,
+   "Lmin": 0.00024029100972885526,
+   "p15": 0.025804740662270065,
+   "eps15": 1.0,
+   "kappa15": 0.9060583878321071,
+   "y40_base_rel": 0.37443386121201144,
+   "g_long": 1.2924944983350533
+  },
+  {
+   "name": "Scarcity: backstop $t=15$",
+   "collapse": false,
+   "q_fall": 8,
+   "no_return": null,
+   "Ypeak": null,
+   "qmin": 0.5439543245353035,
+   "Lmin": 3.160350440710531,
+   "p15": 0.0702127659574468,
+   "eps15": 1.0,
+   "kappa15": 0.32688641919547745,
+   "y40_base_rel": 0.3039802660680786,
+   "g_long": 1.2924782411575324
+  },
+  {
+   "name": "Scarcity: backstop $t=12$",
+   "collapse": false,
+   "q_fall": 8,
+   "no_return": null,
+   "Ypeak": null,
+   "qmin": 0.9465806107951529,
+   "Lmin": 4.497766297434262,
+   "p15": 0.0702127659574468,
+   "eps15": 1.0,
+   "kappa15": 0.3273265309928179,
+   "y40_base_rel": 0.26831531727330266,
+   "g_long": 1.2924573076437746
+  },
+  {
+   "name": "Clean research: $\\xi=2$",
+   "collapse": false,
+   "q_fall": 8,
+   "no_return": null,
+   "Ypeak": null,
+   "qmin": 0.05,
+   "Lmin": 0.08686894644894326,
+   "p15": 0.023404255319148935,
+   "eps15": 0.7430147299885189,
+   "kappa15": 0.7430147299885189,
+   "y40_base_rel": 0.7733942956734727,
+   "g_long": 1.3389636129181188
+  },
+  {
+   "name": "Clean research: $\\xi=5$",
+   "collapse": false,
+   "q_fall": 10,
+   "no_return": null,
+   "Ypeak": null,
+   "qmin": 0.9431885650514692,
+   "Lmin": 4.480649483067425,
+   "p15": 0.023404255319148935,
+   "eps15": 0.48101709809096993,
+   "kappa15": 0.48101709809096993,
+   "y40_base_rel": 0.7733942956734727,
+   "g_long": 1.3389636129181188
+  },
+  {
+   "name": "Both: backstop $t=20$, $\\xi=2$",
+   "collapse": false,
+   "q_fall": 8,
+   "no_return": null,
+   "Ypeak": null,
+   "qmin": 0.22390358342163189,
+   "Lmin": 1.2898296318769964,
+   "p15": 0.025804740662270065,
+   "eps15": 0.7411762228961845,
+   "kappa15": 0.6715489336168073,
+   "y40_base_rel": 0.21919052898787922,
+   "g_long": 1.2675460725847272
+  }
+ ],
+ "tau_s0": 0.03043309400361773,
+ "checks": [
+  {
+   "name": "Scarcity: backstop $t=20$",
+   "monotone": true,
+   "tau_end": 0.009945594511377625
+  },
+  {
+   "name": "Scarcity: backstop $t=15$",
+   "monotone": true,
+   "tau_end": 0.009948165123881957
+  },
+  {
+   "name": "Scarcity: backstop $t=12$",
+   "monotone": true,
+   "tau_end": 0.009961559087582518
+  },
+  {
+   "name": "Clean research: $\\xi=2$",
+   "monotone": true,
+   "tau_end": 0.009460976713100231
+  },
+  {
+   "name": "Clean research: $\\xi=5$",
+   "monotone": true,
+   "tau_end": 0.001710714208045464
+  },
+  {
+   "name": "Both: backstop $t=20$, $\\xi=2$",
+   "monotone": true,
+   "tau_end": 0.0006574345744375786
+  }
+ ]
+}
